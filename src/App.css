@@ -1,0 +1,61 @@
+#root {
+  max-width: 1280px;
+  margin: 2rem auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #f9f9f9 70%, #e3eafc 100%);
+  border-radius: 16px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.10);
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter, transform;
+  transition: filter 250ms, transform 250ms;
+  cursor: pointer;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.7);
+  box-shadow: 0 2px 8px rgba(100,108,255,0.08);
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2.5em #646cffcc);
+  transform: scale(1.12) rotate(-5deg);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2.5em #61dafbcc);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 16s linear;
+  }
+}
+
+.card {
+  padding: 2.5em 2em;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  margin-bottom: 2.5em;
+  transition: box-shadow 200ms;
+}
+.card:hover {
+  box-shadow: 0 8px 32px rgba(100,108,255,0.12);
+}
+
+.read-the-docs {
+  color: #6c7a89;
+  font-size: 1.15em;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
